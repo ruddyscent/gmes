@@ -30,14 +30,14 @@ classifiers = [
 dependencies = [
     "numpy>=2.3",
     "scipy>=1.16",
-    "torch>=2.15,<2.16",
+    "torch>=2.15,<2.17",
 ]
 
 [project.optional-dependencies]
 plot = ["matplotlib>=3.10"]
 hdf5 = ["tables>=3.10"]
-torch-cpu = ["torch>=2.15,<2.16"]
-torch-cu132 = ["torch>=2.15,<2.16"]
+torch-cpu = ["torch>=2.15,<2.17"]
+torch-cu132 = ["torch>=2.15,<2.17"]
 all = [
     "matplotlib>=3.10",
     "tables>=3.10",
